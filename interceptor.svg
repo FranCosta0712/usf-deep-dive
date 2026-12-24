@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" role="img" aria-labelledby="title desc">
+<title id="title">Interceptor Original architecture at Ballona Creek</title><desc id="desc">Current drives floating litter between angled booms into a conveyor between twin hulls. A shuttle distributes debris into six containers on the barge. Solar panels supply power and a sensor sends data to operators.</desc>
+<defs><pattern id="water" width="80" height="55" patternUnits="userSpaceOnUse"><path d="M4 15h31m5 31h31" stroke="#60bfc8" stroke-width="1" opacity=".2"/></pattern><pattern id="belt" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M0 4h15" stroke="#bce7e5" stroke-width="2" opacity=".65"/></pattern></defs>
+<rect width="1000" height="550" rx="16" fill="#153c55"/><rect width="1000" height="550" rx="16" fill="url(#water)"/>
+<g font-family="system-ui,sans-serif" fill="#eaf9fa" font-size="26" font-weight="650">
+<path d="M65 144 348 244M65 420 348 310" fill="none" stroke="#fcc86e" stroke-width="10" stroke-linecap="round" stroke-dasharray="14 5"/>
+<text x="55" y="101">Floating booms</text><path d="m151 110 14 62" stroke="#eaf9fa" stroke-width="2"/>
+<path d="M62 275h185m-15-11 15 11-15 11" stroke="#8ce6d9" stroke-width="3" fill="none"/><text x="63" y="254">Current</text>
+<g fill="#ffc875"><circle cx="132" cy="294" r="5"/><path d="m173 243 9-5 7 8-10 6z"/><circle cx="206" cy="298" r="6"/><path d="m270 267 8-6 8 8-12 9z"/></g>
+<path d="M382 167h368q32 0 56 23l20 23H350v-21zM350 341h476l-20 23q-24 23-56 23H382l-32-25z" fill="#d9edec" stroke="#8cc9ce" stroke-width="3"/>
+<rect x="349" y="241" width="158" height="74" rx="8" fill="#0b2035" stroke="#75d6d2" stroke-width="3"/><rect x="356" y="247" width="145" height="62" rx="4" fill="url(#belt)"/>
+<rect x="516" y="221" width="277" height="110" rx="9" fill="#0b2035" stroke="#75d6d2" stroke-width="3"/>
+<g fill="#167a84" stroke="#93dbd8" stroke-width="1"><rect x="530" y="230" width="74" height="39" rx="3"/><rect x="617" y="230" width="74" height="39" rx="3"/><rect x="704" y="230" width="74" height="39" rx="3"/><rect x="530" y="282" width="74" height="39" rx="3"/><rect x="617" y="282" width="74" height="39" rx="3"/><rect x="704" y="282" width="74" height="39" rx="3"/></g>
+<path d="M512 276h276" stroke="#deefec" stroke-width="2"/><rect x="602" y="267" width="55" height="18" rx="4" fill="#ffc875"/>
+<rect x="573" y="174" width="126" height="31" rx="3" fill="#096a91"/><path d="M603 174v31m32-31v31m32-31v31m-94-15h126" stroke="#91dcdf" opacity=".8"/>
+<path d="M820 269q40 4 51-34m-37 61q55 0 68-53m-51 81q65-8 85-76" fill="none" stroke="#8ce6d9" stroke-width="3"/><circle cx="805" cy="275" r="6" fill="#ffc875"/>
+<g stroke="#eaf9fa" stroke-width="2" fill="none"><path d="m425 239-13-95"/><path d="m639 173 9-50"/><path d="m806 267 77-93"/><path d="m633 287-17 149"/><path d="m432 387-12 69"/><path d="m742 322 23 119"/></g>
+<text x="326" y="132">Conveyor</text><text x="574" y="107">Solar panels</text><text x="778" y="134">Fill sensor</text><text x="815" y="161">and data link</text>
+<text x="268" y="487">Twin catamaran hulls</text><text x="544" y="467">Shuttle</text><text x="722" y="469">Six containers</text><text x="740" y="497">on barge</text>
+</g></svg>
